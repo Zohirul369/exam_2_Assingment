@@ -17,6 +17,7 @@ import 'Module_13/class_4.dart';
 import 'Module_14/class_1.dart';
 import 'Module_14/class_2.dart';
 import 'Module_14/class_3.dart';
+import 'Module_15/class_1.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -30,8 +31,9 @@ class MyApp extends StatelessWidget {
         '/home' : (context)=> MFourteenClassThree(),
         '/logIn' : (context)=> MEleClass_2(),
         '/TabBar' : (context)=> MFourteenClassThree(),
+        '/BottomNav' : (context)=> M15Class1(),
       },
-      initialRoute: '/TabBar',
+      initialRoute: '/BottomNav',
 
       //home: MEleClass_2(),
       theme: ThemeData(
